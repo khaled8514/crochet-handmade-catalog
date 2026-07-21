@@ -1,0 +1,6 @@
+{
+  "name": "Crochet & Handmade Catalog",
+  "description": "A beautiful catalog for handmade crochet products with light/dark themes, search & filters, WhatsApp ordering, bilingual support, and an admin dashboard for product management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
